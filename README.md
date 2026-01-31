@@ -44,3 +44,7 @@ git push -u origin main
 
 ---
 Developed by **Official Media Cell**
+git add .
+git commit -m "Public Release Version"
+git branch -M main
+git push -u origin main
