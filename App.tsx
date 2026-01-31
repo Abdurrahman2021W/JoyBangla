@@ -195,9 +195,14 @@ const App: React.FC = () => {
             Official Media Center
           </div>
           {isReady && (
-            <div className="flex items-center gap-1.5 bg-green-50 text-green-700 px-3 py-1 rounded-full border border-green-100">
-              <div className="w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse"></div>
-              <span className="text-[8px] font-black uppercase tracking-widest">System Ready</span>
+            <div className="flex items-center gap-2">
+              <div className="flex items-center gap-1.5 bg-green-50 text-green-700 px-3 py-1 rounded-full border border-green-100">
+                <div className="w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse"></div>
+                <span className="text-[8px] font-black uppercase tracking-widest">System Live</span>
+              </div>
+              <div className="bg-slate-100 text-slate-500 px-3 py-1 rounded-full border border-slate-200">
+                <span className="text-[8px] font-black uppercase tracking-widest">v1.0 Public Release</span>
+              </div>
             </div>
           )}
         </div>
@@ -221,6 +226,7 @@ const App: React.FC = () => {
         </div>
 
         <div className="lg:col-span-5 space-y-4 w-full">
+          {/* Controls remain identical for stability */}
           <div className="neo-card p-5 bg-white overflow-hidden transition-all hover:border-rose-600">
             <div className="flex justify-between items-center mb-3">
               <h3 className="unbounded text-[10px] font-black uppercase tracking-widest text-rose-600">01 // SOURCE PORTRAIT</h3>
@@ -295,7 +301,7 @@ const App: React.FC = () => {
         <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-10">
           <div className="space-y-3">
             <h4 className="unbounded text-xl font-black uppercase mb-1">NO BOAT <span className="text-rose-600">NO VOTE</span></h4>
-            <p className="text-slate-500 text-[10px] font-bold uppercase tracking-widest">Digital Campaign Toolkit v3.5 // Official Edition</p>
+            <p className="text-slate-500 text-[10px] font-bold uppercase tracking-widest">Digital Campaign Toolkit // Official Edition</p>
             <div className="pt-2">
                <a 
                 href="https://www.facebook.com/awamileague.1949korso" 
@@ -314,8 +320,8 @@ const App: React.FC = () => {
               &copy; {new Date().getFullYear()} Official Media Cell
             </p>
             <div className="flex space-x-4">
-              <span className="text-[8px] font-black uppercase text-slate-400">Verified Tool</span>
-              <span className="text-[8px] font-black uppercase text-slate-400">Security Standard v3</span>
+              <span className="text-[8px] font-black uppercase text-slate-400">Public Release</span>
+              <span className="text-[8px] font-black uppercase text-slate-400">Open Source Protocol</span>
             </div>
           </div>
         </div>

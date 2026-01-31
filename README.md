@@ -1,36 +1,46 @@
 
-# Official Campaign DP Generator
+# 🇧🇩 Official Campaign DP Generator (Pro Version)
 
-একটি হাই-পারফরম্যান্স ওয়েব টুল যা দিয়ে আপনি সহজেই ক্যাম্পেইনের জন্য অফিশিয়াল প্রোফাইল ফ্রেম তৈরি করতে পারবেন।
+![License](https://img.shields.io/badge/License-Official-red.svg)
+![Version](https://img.shields.io/badge/Version-1.0.0-black.svg)
+![Platform](https://img.shields.io/badge/Platform-Web-blue.svg)
 
-## Features
-- রিয়েল-টাইম ক্যানভাস রেন্ডারিং।
-- হাই-রেজোলিউশন (১০৮০x১০৮০) PNG আউটপুট।
-- মোবাইল ফ্রেন্ডলি রেসপনসিভ ডিজাইন।
-- ইনস্ট্যান্ট ডাউনলোড সুবিধা।
+এটি একটি হাই-রেজোলিউশন প্রোফাইল পিকচার ফ্রেম জেনারেটর। রাজনৈতিক বা সামাজিক ক্যাম্পেইনের জন্য অফিশিয়াল লুকিং ডিজিটাল সাপোর্ট ইমেজ তৈরি করতে এই টুলটি ডিজাইন করা হয়েছে।
 
-## How to Fix "Repository Already Exists" Error
+## 🚀 Live Demo
+[আপনার-GitHub-লিংক এখানে দিন]
 
-যদি আপনি GitHub-এ আপলোড করার সময় দেখেন যে রিপোজিটরি অলরেডি আছে, তবে নিচের কমান্ডগুলো অনুসরণ করুন:
+## 🛠 Features
+- **Official Branding:** অফিশিয়াল ফন্ট (Unbounded & Hind Siliguri) এবং কালার প্যালেট।
+- **Precision Controls:** জুম এবং পজিশনিং স্লাইডার ব্যবহার করে নিখুঁতভাবে ছবি সেট করার সুবিধা।
+- **High Resolution:** ১০৮০x১০৮০ পিক্সেল HD আউটপুট (Facebook/WhatsApp এর জন্য উপযুক্ত)।
+- **Neo-Brutalist UI:** আধুনিক এবং নজরকাড়া ইউজার ইন্টারফেস।
 
-1. **পিসিতে আপনার প্রজেক্ট ফোল্ডারে যান।**
-2. **বিদ্যমান রিপোজিটরির সাথে কানেক্ট করুন:**
-   ```bash
-   git remote set-url origin https://github.com/your-username/your-repo-name.git
-   ```
-3. **কোড পুশ করুন:**
-   ```bash
-   git add .
-   git commit -m "Updated campaign tool"
-   git push -u origin main
-   ```
+## ⚠️ "GitHub Repository Already Exists" সমাধান
+যদি আপনার GitHub-এ অলরেডি একই নামে রিপোজিটরি থাকে, তবে নতুন করে তৈরি না করে বিদ্যমান রিপোজিটরিতে কোড পুশ করতে নিচের কমান্ডগুলো ব্যবহার করুন:
 
-## Hosting on GitHub Pages
+```bash
+# ১. গিট ইনিশিয়ালাইজ করুন (যদি না করা থাকে)
+git init
 
-1. রিপোজিটরি সেটিংস (Settings) এ যান।
-2. বাম পাশের মেনু থেকে **Pages** সিলেক্ট করুন।
-3. **Build and deployment** সেকশনে Branch হিসেবে `main` এবং ফোল্ডার হিসেবে `/ (root)` সিলেক্ট করে Save করুন।
-4. কয়েক মিনিট পর আপনার সাইটটি লাইভ হয়ে যাবে।
+# ২. বিদ্যমান রিপোজিটরির সাথে লিংক সেট করুন
+git remote set-url origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
 
-## Customizing the Frame
-অ্যাপের ডিজাইন বা স্লোগান পরিবর্তন করতে `App.tsx` ফাইলের `drawFrame` ফাংশনটি এডিট করুন।
+# ৩. কোড পুশ করুন
+git add .
+git commit -m "Public Release Version"
+git branch -M main
+git push -u origin main
+```
+
+## 🌐 How to Host on GitHub Pages (Public)
+১. আপনার GitHub রিপোজিটরিতে গিয়ে **Settings**-এ ক্লিক করুন।
+২. বাম দিকের মেনু থেকে **Pages** সিলেক্ট করুন।
+৩. **Build and deployment** সেকশনে:
+   - Source: `Deploy from a branch`
+   - Branch: `main`
+   - Folder: `/ (root)`
+৪. **Save** বাটনে ক্লিক করুন। কয়েক মিনিট পর আপনার সাইটটি `https://yourname.github.io/repo-name` লিংকে পাবলিকলি দেখা যাবে।
+
+---
+Developed by **Official Media Cell**
